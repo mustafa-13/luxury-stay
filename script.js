@@ -72,6 +72,7 @@
 
   $("callBtn").href = "tel:" + String(C.phone).replace(/[^\d+]/g, "");
   $("footName").textContent = "\u00A9 " + new Date().getFullYear() + " " + C.name;
+  $("footAddr").textContent = C.address;
   $("footContact").textContent = C.phone + (C.email ? " | " + C.email : "");
 
   // Enquiry forms (hero card and full form) -> WhatsApp
